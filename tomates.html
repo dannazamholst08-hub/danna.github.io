@@ -1,0 +1,153 @@
+ <!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tomates — Calorías y Nutrición</title>
+  <style>
+    :root{
+      --bg:#f7f7f8;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f766e;
+      --glass:rgba(15,118,110,0.06);
+      --shadow: 0 6px 18px rgba(15,23,42,0.06);
+      font-family: system-ui, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.45}
+    .container{max-width:1100px;margin:36px auto;padding:20px}
+    header.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:14px}
+    header.breadcrumb a{color:var(--muted);text-decoration:none}
+    .grid{display:grid;grid-template-columns: 1fr 320px;gap:24px}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:var(--shadow)}
+    .food-hero{display:flex;gap:20px;align-items:center}
+    .food-hero img{width:170px;height:170px;object-fit:cover;border-radius:12px;border:1px solid #eee}
+    .food-info h1{margin:0;font-size:26px}
+    .food-info p{margin:8px 0 0;color:var(--muted)}
+    .nutri-row{display:flex;gap:12px;margin-top:18px}
+    .nutri-pill{background:var(--glass);padding:10px 14px;border-radius:10px;font-weight:600}
+    .serving{margin-top:18px;display:flex;gap:12px;align-items:center}
+    .serving select{padding:8px;border-radius:8px;border:1px solid #e6e6e9}
+    .nutrition-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .nut-box{background:linear-gradient(180deg,rgba(0,0,0,0.01),transparent);border-radius:10px;padding:12px;text-align:center}
+    .nut-box .val{font-size:18px;font-weight:700}
+    .nut-box .lbl{font-size:12px;color:var(--muted)}
+    table.facts-table{width:100%;border-collapse:collapse;margin-top:18px}
+    table.facts-table td, table.facts-table th{padding:8px 6px;border-bottom:1px solid #f2f2f4}
+    table.facts-table th{font-weight:600;text-align:left;color:var(--muted)}
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .food-hero img{width:120px;height:120px}
+    }
+    @media (max-width:520px){
+      .nutrition-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="breadcrumb">Inicio &gt; Alimentos genéricos &gt; <strong>Tomates</strong></nav>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="food-hero">
+            <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=600&q=60" alt="Tomates">
+            <div class="food-info">
+              <h1>Tomates (100 g) — Genérico</h1>
+              <p>Vegetal fresco, crudo. Datos nutricionales por cada 100 gramos comestibles.</p>
+
+              <div class="nutri-row">
+                <div class="nutri-pill">18 kcal</div>
+                <div class="nutri-pill">Carbohidratos 3.92 g</div>
+                <div class="nutri-pill">Grasas 0.2 g</div>
+              </div>
+
+              <div class="serving">
+                <label for="portion">Porción:</label>
+                <select id="portion" aria-label="Seleccionar porción">
+                  <option value="100">100 g</option>
+                  <option value="200">200 g</option>
+                </select>
+                <div style="margin-left:auto;color:var(--muted);font-size:14px">Fuente: FatSecret</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nutrition-grid">
+            <div class="nut-box">
+              <div class="val">18</div><div class="lbl">kcal</div>
+            </div>
+            <div class="nut-box">
+              <div class="val">3.92 g</div><div class="lbl">Carbohidratos</div>
+            </div>
+            <div class="nut-box">
+              <div class="val">2.63 g</div><div class="lbl">Azúcares</div>
+            </div>
+            <div class="nut-box">
+              <div class="val">1.2 g</div><div class="lbl">Fibra</div>
+            </div>
+            <div class="nut-box">
+              <div class="val">0.88 g</div><div class="lbl">Proteína</div>
+            </div>
+            <div class="nut-box">
+              <div class="val">0.2 g</div><div class="lbl">Grasa</div>
+            </div>
+          </div>
+
+          <div class="facts">
+            <h3>Información nutricional (por 100 g)</h3>
+            <table class="facts-table">
+              <tr><th>Calorías</th><td>18 kcal</td></tr>
+              <tr><th>Grasas</th><td>0.2 g</td></tr>
+              <tr><th>Grasas saturadas</th><td>0.046 g</td></tr>
+              <tr><th>Carbohidratos</th><td>3.92 g</td></tr>
+              <tr><th>Azúcares</th><td>2.63 g</td></tr>
+              <tr><th>Fibra</th><td>1.2 g</td></tr>
+              <tr><th>Proteínas</th><td>0.88 g</td></tr>
+              <tr><th>Sodio</th><td>5 mg</td></tr>
+              <tr><th>Potasio</th><td>237 mg</td></tr>
+            </table>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px">
+          <h3>Descripción</h3>
+          <p>El tomate es un vegetal fresco muy bajo en calorías. Aporta hidratos de carbono, algo de fibra, pequeñas cantidades de proteína y grasas, y minerales como potasio. Es ideal en ensaladas, salsas o como acompañamiento ligero.</p>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card sidebar">
+          <h4>Otros alimentos</h4>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <a href="#">Lechuga (100 g)</a>
+            <a href="#">Zanahoria cruda (100 g)</a>
+            <a href="#">Pepino (100 g)</a>
+            <a href="#">Pimiento (100 g)</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const portion = document.getElementById('portion');
+    portion.addEventListener('change', ()=>{
+      const val = Number(portion.value);
+      const factor = val/100;
+      const nut = {cal:18, carbs:3.92, sugar:2.63, fiber:1.2, protein:0.88, fat:0.2};
+      document.querySelector('.nutri-row .nutri-pill').textContent = Math.round(nut.cal*factor) + ' kcal';
+      const boxes = document.querySelectorAll('.nutrition-grid .nut-box .val');
+      boxes[0].textContent = Math.round(nut.cal*factor);
+      boxes[1].textContent = (nut.carbs*factor).toFixed(2) + ' g';
+      boxes[2].textContent = (nut.sugar*factor).toFixed(2) + ' g';
+      boxes[3].textContent = (nut.fiber*factor).toFixed(2) + ' g';
+      boxes[4].textContent = (nut.protein*factor).toFixed(2) + ' g';
+      boxes[5].textContent = (nut.fat*factor).toFixed(2) + ' g';
+    });
+  </script>
+</body>
+</html>
